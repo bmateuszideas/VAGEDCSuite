@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-08T15:00:00+01:00",
+  "project_root": "/workspace/github__bmateuszideas__VAGEDCSuite",
+  "files_snapshot": {
+    "top_level_dirs": ["Components", "Docs", "Helpers", "lib", "MapViewerEventArgs", "Models", "packages", "Properties", "Rendering", "Resources", "Services", "Tests", "Theming"],
+    "forms": ["ctrlAirmassResult.cs", "ctrlAxisEditor.cs", "ctrlCompressorMap.cs", "ctrlReleaseNotes.cs", "frmAbout.cs", "frmBinCompare.cs", "frmBinmerger.cs", "frmBrowseFiles.cs", "frmChangeNote.cs", "frmChecksumIncorrect.cs", "frmCodeBlocks.cs", "frmDecodeVIN.cs", "frmEast.cs", "frmEEPromEditor.cs", "frmEOICalculator.cs", "frmFirmwareInfo.cs", "frmInfoBox.cs", "frmMain.cs", "frmPartNumberList.cs", "frmPartnumberLookup.cs", "frmProgress.cs", "frmProjectLogbook.cs", "frmProjectProperties.cs", "frmProjectSelection.cs", "frmProjectTransactionPurge.cs", "frmRebuildFileParameters.cs", "frmSearchMaps.cs", "frmSettings.cs", "frmSplash.cs", "frmSymbolSelect.cs", "frmTransactionLog.cs", "frmTurboCompressorAnalysis.cs", "frmUpdateAvailable.cs", "HexViewer.cs", "VListBox.cs"],
+    "parsers": ["EDC15CFileParser.cs", "EDC15MFileParser.cs", "EDC15P6FileParser.cs", "EDC15PFileParser.cs", "EDC15VFileParser.cs", "EDC16FileParser.cs", "EDC17FileParser.cs", "MSA15FileParser.cs", "MSA6FileParser.cs"],
+    "services": ["ChartService", "ChecksumService", "ClipboardService", "DataConversionService", "EOICalculatorService", "ExportService", "FileComparisonService", "FileOperationsManager", "FirmwareService", "ImportExportService", "LaunchControlService", "LayoutService", "MapDataService", "MapDescriptionService", "MapOperationService", "MapRenderingService", "MapValidationService", "MapViewerController", "MapViewerCoordinator", "MapViewerService", "ProjectRebuildService", "ProjectService", "QuickAccessService", "SearchService", "SelectionAnalyzer", "SmokeLimiterService", "SmoothingService", "TooltipService", "TransactionService", "TurboCompressorService", "UndoRedoService", "ViewSynchronizationService"],
+    "tests": ["Tests/ChartServiceTests.cs", "Tests/ClipboardServiceTests.cs", "Tests/DataConversionServiceTests.cs", "Tests/MapRenderingServiceTests.cs", "Tests/MapViewerExIntegrationTests.cs", "Tests/SmoothingServiceTests.cs"],
+    "critical_files": {
+      "Program.cs": "entry point",
+      "frmMain.cs": "main form shell",
+      "Tools.cs": "global singleton state",
+      "IEDCFileParser.cs": "parser base class",
+      "VAGSuite.csproj": "build config (218 Compile items)",
+      "packages.config": "NuGet deps (8 packages)"
+    }
+  }
+}
